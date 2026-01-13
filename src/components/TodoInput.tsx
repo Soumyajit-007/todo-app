@@ -10,10 +10,10 @@ const TodoInput: React.FC<TodoInputProps> = ({ onAdd }) => {
   const handleAdd = () => {
     if (task.trim() === "") return;
     onAdd(task);
-    setTask(""); // Clear input after adding
+    setTask(""); 
   };
 
-  // Allow adding by pressing Enter key
+  
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === 'Enter') handleAdd();
   };

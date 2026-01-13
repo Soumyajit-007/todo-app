@@ -11,7 +11,7 @@ const TodoItem: React.FC<TodoItemProps> = ({ todo, onToggle, onDelete }) => {
   return (
     <li className='flex items-center justify-between bg-gray-50 p-3 rounded-lg hover:bg-gray-100 transition-colors'>
       <div className='flex items-center gap-3 flex-1 overflow-hidden'>
-        {/* 1. The Checkbox Input */}
+        
         <input 
           type="checkbox" 
           checked={todo.completed} 
@@ -19,7 +19,7 @@ const TodoItem: React.FC<TodoItemProps> = ({ todo, onToggle, onDelete }) => {
           className="w-5 h-5 text-blue-600 rounded focus:ring-blue-500 cursor-pointer"
         />
         
-        {/* 2. The Task Text (Clicking this also toggles it for better UX) */}
+        
         <span
           onClick={() => onToggle(todo.id)}
           className={`cursor-pointer flex-1 truncate select-none ${
